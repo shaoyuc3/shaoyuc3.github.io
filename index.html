@@ -155,7 +155,37 @@
   <tr><td><sectionheading>&nbsp;&nbsp;Publications</sectionheading></td></tr>
 </table>
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
-    <tr>
+  <tr>
+      <td width="33%" valign="top" align="center">
+          <img src="images/part_a_openface_au_face_heatmaps_dfew_video_crop.png" alt="sym" width="500" height="150" style="border-radius:15px">
+      </td>
+
+      <td width="67%" valign="top">
+          <p>
+              <a href="#" id="scla"></a>
+              <heading>Learning Subject-Specific Adaptation for Emotion Understanding</heading></a>
+              <br> 
+              <u><b>Shao-Yu Chang</b></u>, Jingyi Xu, Hieu Le, Dimitris Samaras
+              <br>
+          </p>
+  
+          <div class="poster" id="scla">
+          | <a href="javascript:toggleblock('scla_abs')">abstract</a> | <a href="https://shaoyuc3.github.io/">arXiv (coming soon)</a> |
+  
+          <p align="justify">
+              <i id='scla_abs'>
+                People express emotions differently.
+                Psychological studies highlight systematic individual differences in facial expression and affective dynamics, yet most existing emotion recognition models apply shared prediction rules across individuals.
+                Inspired by these findings, we propose a personalization framework that learns subject-specific behavioral profiles conditioned on a small support set of unlabeled videos.
+                A lightweight hypernetwork generates low-rank parameters that define subject-specific transformations of the query facial-behavior representations, producing personalized corrections to a frozen population-level predictor.
+                We further tailor calibration to different prediction spaces: for continuous affect, we adjust the local affective level while preserving temporal variations; for categorical emotion, we recalibrate the relative evidence among emotion classes.
+                Experiments across multiple datasets and backbone models demonstrate improved emotion recognition and meaningful subject-specific adaption.
+              </i>
+          </p>
+          </div>
+      </td>
+  </tr> 
+  <tr>
         <td width="33%" valign="top" align="center">
             <img src="images/part_a_openface_au_face_heatmaps_dfew_video_crop.png" alt="sym" width="500" height="150" style="border-radius:15px">
         </td>
@@ -163,7 +193,7 @@
         <td width="67%" valign="top">
             <p>
                 <a href="#" id="ling_aff"></a>
-                <heading>Evaluating Facial Representations for Predicting Language-Derived Emotion in Clinical Interviews</heading></a>
+                <heading>Evaluating Facial Representations for Capturing Linguistic Emotion</heading></a>
                 <br> 
                 <u><b>Shao-Yu Chang</b></u>, Panagiotis Kaliosis, Roman Kotov, Dimitris Samaras, H Andrew Schwartz
                 <br>
@@ -514,6 +544,10 @@ hideblock('AU_abs');
 
 <script xml:space="preserve" language="JavaScript">
 hideblock('ling_aff_abs');
+</script>
+
+<script xml:space="preserve" language="JavaScript">
+hideblock('scla_abs');
 </script>
 
 <script xml:space="preserve" language="JavaScript">
