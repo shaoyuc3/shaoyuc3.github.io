@@ -1,279 +1,177 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
-  <style type="text/css">
-  /* Design Credits: Jon Barron and Abhishek Kar and Saurabh Gupta*/
-  a {
-  color: #1772d0;
-  text-decoration:none;
-  }
-  a:focus, a:hover {
-  color: #f09228;
-  text-decoration:none;
-  }
-  body,td,th {
-    font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-    font-size: 16px;
-    font-weight: 400
-  }
-  heading {
-    font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-    font-size: 18px;
-    font-weight: 1000
-  }
-  strong {
-    font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-    font-size: 16px;
-    font-weight: 800
-  }
-  strongred {
-    font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-    color: 'red' ;
-    font-size: 16px
-  }
-  sectionheading {
-    font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-    font-size: 22px;
-    font-weight: 600
-  }
-  pageheading {
-    font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
-    font-size: 38px;
-    font-weight: 400
-  }
-  </style>
-  <link rel="icon" type="image/png" href="images/star_thumbnail.png">
-  <script type="text/javascript" src="js/hidebib.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shao-Yu (Becca) Chang — Ph.D. student in Computer Science at Stony Brook University researching human-centered computer vision, multimodal emotion understanding, and individual-specific affective patterns.">
   <title>Shao-Yu (Becca) Chang</title>
-  <meta name="Shao-Yu Chang's Homepage" http-equiv="Content-Type" content="Shao-Yu Chang's Homepage">
-  <link href='https://fonts.googleapis.com/css?family=Titillium+Web:400,600,400italic,600italic,300,300italic' rel='stylesheet' type='text/css'>
-  <!-- Start : Google Analytics Code -->
-  <!-- <script>
-    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-    ga('create', 'UA-64069893-1', 'auto');
-    ga('send', 'pageview');
-  </script> -->
-  <!-- End : Google Analytics Code -->
-  <!-- Scramble Script by Jeff Donahue -->
-  <script src="js/scramble.js"></script>
+  <link rel="icon" type="image/png" href="images/star_thumbnail.png">
+  <style>
+:root { --bg-color:#fff; --text-color:#333; --text-secondary:#666; --accent-color:#0055aa; --border-color:#eef0f2; --teaser-bg:#f5f5f7; --teaser-text:#999; }
+@media (prefers-color-scheme:dark) { :root { --bg-color:#0d0d0d; --text-color:#f5f5f7; --text-secondary:#aaa; --accent-color:#2997ff; --border-color:#292929; --teaser-bg:#161617; --teaser-text:#777; } }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; background:var(--bg-color); color:var(--text-color); line-height:1.5; -webkit-font-smoothing:antialiased; }
+a { color:var(--accent-color); text-decoration:none; }
+a:hover, a:focus-visible { text-decoration:underline; }
+.wrapper { display:grid; grid-template-columns:260px minmax(0,1fr); gap:50px; max-width:1100px; margin:0 auto; padding:60px 24px; }
+.sidebar { position:sticky; top:60px; height:fit-content; }
+.profile-photo { width:100%; max-width:240px; aspect-ratio:1/1; object-fit:cover; border-radius:12px; border:1px solid var(--border-color); margin-bottom:20px; }
+.sidebar h1 { font-size:1.8rem; font-weight:700; letter-spacing:-.02em; margin-bottom:6px; }
+.sidebar-title { font-size:.95rem; color:var(--text-secondary); margin-bottom:20px; line-height:1.4; }
+.sidebar-links { display:flex; flex-direction:column; gap:8px; margin-bottom:30px; }
+.sidebar-links a { font-size:.95rem; font-weight:500; }
+.main-content { display:flex; flex-direction:column; gap:40px; min-width:0; }
+section h2 { font-size:1.3rem; font-weight:700; margin-bottom:20px; padding-bottom:8px; border-bottom:1px solid var(--border-color); text-transform:uppercase; letter-spacing:.05em; }
+p { font-size:.98rem; line-height:1.6; margin-bottom:16px; }
+/* Experience appears before Updates; original icon images are retained */
+.experience-list { display:flex; flex-direction:column; gap:16px; }
+.experience-item { display:flex; align-items:center; gap:16px; }
+.experience-icon { width:54px; height:54px; object-fit:contain; flex-shrink:0; }
+.experience-description { flex:1; min-width:0; }
+.experience-description h3 { font-size:1rem; font-weight:600; }
+.experience-description p { font-size:.9rem; margin:0; color:var(--text-secondary); }
+.experience-date { white-space:nowrap; color:var(--text-secondary); font-size:.87rem; text-align:right; }
+.news-list, .awards-list { list-style:none; display:flex; flex-direction:column; gap:10px; font-size:.95rem; }
+.news-date { font-weight:600; background:var(--border-color); padding:2px 6px; border-radius:4px; margin-right:8px; font-size:.85rem; }
+.pub-row { display:flex; align-items:flex-start; gap:24px; margin-bottom:32px; }
+.pub-row:last-child { margin-bottom:0; }
+.pub-figure-container { width:25%; aspect-ratio:1.5; flex-shrink:0; display:flex; justify-content:center; align-items:center; overflow:hidden; border:1px solid var(--border-color); border-radius:8px; background:var(--teaser-bg); }
+.pub-figure { width:100%; height:100%; object-fit:contain; }
+.pub-details { flex:1; min-width:0; }
+.pub-title { font-size:1rem; font-weight:600; margin-bottom:4px; line-height:1.4; }
+.pub-authors { font-size:.9rem; color:var(--text-secondary); margin-bottom:4px; }
+.pub-note { font-size:.78rem; color:var(--text-secondary); margin-bottom:5px; }
+.pub-venue { font-size:.88rem; font-weight:600; margin-right:12px; }
+.pub-links { display:inline-flex; flex-wrap:wrap; gap:12px; margin-top:4px; vertical-align:baseline; }
+.pub-links a, .abstract-toggle { font-size:.85rem; color:var(--accent-color); font-family:inherit; }
+.abstract-toggle { background:none; border:0; cursor:pointer; padding:0; }
+.abstract-toggle:hover,.abstract-toggle:focus-visible { text-decoration:underline; }
+.pub-abstract { margin-top:12px; font-size:.9rem; line-height:1.6; color:var(--text-secondary); text-align:justify; }
+.project-summary { font-size:.95rem; color:var(--text-secondary); }
+.awards-list li::before { content:'•'; margin-right:10px; color:var(--text-secondary); }
+footer { margin-top:12px; padding-top:20px; border-top:1px solid var(--border-color); text-align:center; font-size:.85rem; color:var(--text-secondary); }
+@media (max-width:768px) {
+ .wrapper { grid-template-columns:1fr; gap:30px; padding:40px 20px; }
+ .sidebar { position:static; text-align:center; display:flex; flex-direction:column; align-items:center; }
+ .sidebar-links { flex-direction:row; justify-content:center; flex-wrap:wrap; gap:12px; margin-bottom:10px; }
+ .pub-row { flex-direction:column; gap:12px; }
+ .pub-figure-container { width:100%; max-width:320px; aspect-ratio:1.8; }
+ .experience-date { white-space:normal; }
+}
+  </style>
 </head>
-
 <body>
-<table width="1000" border="0" align="center" border="0" cellspacing="0" cellpadding="20">
-  <tr><td>
-
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-  <p align="center">
-    <pageheading>Shao-Yu (Becca) Chang</pageheading><br>
-    <b>email</b>: shaochang -at- cs.stonybrook.edu
-    <font id="email" style="display:inline;">
-      <noscript><i>Please enable Javascript to view</i></noscript>
-    </font>
-  </p>
-
-  <tr>
-    <td width="37%" valign="top"><a href="images/0511F56C-A18C-47A7-91B9-8B70433298A5_1_201_a.jpeg"><img src="images/0511F56C-A18C-47A7-91B9-8B70433298A5_1_201_a.jpeg" width="100%" style="border-radius:10px"></a>
-      <p align=center>
-          | <a href="https://drive.google.com/file/d/1_7MIlvApzMfWR9XRCV1EUeCkCEek6QIG/view?usp=sharing">CV</a> |
-          <a href="https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AFix5MaaKvaX_R2cMbG8Boin7gKD0col0RaGOu-5DAlRVR2_SMXAFV5x5lLSEtxh-XzOuauH3ttQ0TSYYdOvHA&user=1oHkIZUAAAAJ">Google Scholar</a> |
-          <a href="https://github.com/shaoyuc3">Github</a> |
-          <a href="https://www.linkedin.com/in/shao-yu-becca-chang-2399431b0/">Linkedin</a> |
-      </p>
-    </td>
-
-    <td width="60%" valign="top" align="justify">
-        <p>
-          I am a third-year Ph.D. student in Computer Science at <a href="https://www.cs.stonybrook.edu/">Stony Brook University</a> working with Prof. <a href="https://www3.cs.stonybrook.edu/~samaras/">Dimitris Samaras</a> at <a href="https://www3.cs.stonybrook.edu/~cvl/">CVLab</a>.
-          <br>
-          <br>
-          My research focuses on learning visual and multimodal representations for human emotion and behavior understanding, with an emphasis on modeling individual-specific affective patterns.
-          I am fortunate to collaborate with Prof. <a href="https://neuro.stonybrookmedicine.edu/postgraduate-education-and-research/faculty/roman-kotov">Roman Kotov</a> and Dr. <a href="https://scholar.google.com/citations?user=47b3-2UAAAAJ&hl=en">Min Eun (Michelle) Jeon</a> from the <a href="https://renaissance.stonybrookmedicine.edu/psychiatry">Department of Psychiatry and Behavioral Science</a> on multimodal mental disorder prediction from clinical interviews.
-          I have also conducted research on generative models, including diffusion-based methods for image and video synthesis, editing, and virtual try-on.
-          <br>
-          <br>
-          Previously, I was a Research Assistant in <a href="https://homepage.iis.sinica.edu.tw/~liutyng/">CVML Lab</a> at <a href="https://www.iis.sinica.edu.tw/en/index.html">Academia Sinica</a>, working with Prof. <a href="https://homepage.iis.sinica.edu.tw/pages/liutyng/index_en.html">Tyng-Luh Liu</a>.
-          I earned my Master's degree in Applied Mathematics with a specialization in Computational Science and Engineering at <a href="https://illinois.edu/">UIUC</a>, where I worked with Prof. <a href="http://luthuli.cs.uiuc.edu/~daf/">David Forsyth</a> and Prof. <a href="https://slazebni.cs.illinois.edu/">Svetlana Lazebnik</a>, and my B.S. in Applied Mathematics from <a href="https://www.math.nycu.edu.tw/faculty/e_index.php">National Chiao Tung University</a>, where I worked with Prof. <a href="https://jupiter.math.nycu.edu.tw/~ctw/">Chin-Tien Wu</a>.
-          <br>
-          <br>
-          <!-- <b>
-          I am actively seeking for a research internship for 2025 Summer.
-          Please feel free to reach out to me if you believe I am a good fit for your research team!
-          <b> -->
-        </p>
-        </td>
-  </tr>
-</table>
-
-
-<!-- =================== Experience =================== -->
-<table width="100%" align="center" style="margin-left:10px" cellspacing="0" cellpadding="0" border="0">
-    <tr>
-        <th width="16.6%" valign="top" align="center">
-        <img src="images/sbu_logo.png" alt="sym" width="35%"></a>
-        <p style="line-height:1.3; font-size:12pt">SBU<br>Ph.D. in CS<br>Aug. 24 - Present</p>
-        </th>
-      
-        <th width="16.6%" valign="top" align="center">
-        <img src="images/iis_logo.png" alt="sym" width="35%"></a>
-        <p style="line-height:1.3; font-size:12pt">Academia Sinica<br>Research Assistant<br>Jul. 23 - May. 24</p>
-        </th>
-  
-        <th width="16.6%" valign="top" align="center">
-        <img src="images/uiuc_logo.png" alt="sym" width="24%"></a>
-        <p style="line-height:1.3; font-size:12pt">UIUC<br>MS in Applied Math<br>Aug. 21 - May. 23</p>
-        </th>
-
-        <th width="16.6%" valign="top" align="center">
-        <img src="images/nctu_icon.png" alt="sym" width="35%"></a>
-        <p style="line-height:1.3; font-size:12pt">NCTU<br>BS in Applied Math<br>Research Assistant</p>
-        </th>
-    </tr>
-</table>
-
-<br>
-
-  <!-- =================== Updates =================== -->
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="8">
-  <tr><td>
-    <sectionheading>&nbsp;&nbsp;Updates</sectionheading>
-    <ul>
-      <li> [08/2025] Join <a href="https://www3.cs.stonybrook.edu/~cvl/">CVLab</a> at SBU, advised by Prof. <a href="https://www3.cs.stonybrook.edu/~samaras/">Dimitris Samaras</a>!</li>
-      <li> [08/2024] Start my Ph.D. at SBU CS!</li>
-    </ul>
-  </td></tr>
-</table>
-
-<br>
-  
-<!-- =================== Publications =================== -->
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
-  <tr><td><sectionheading>&nbsp;&nbsp;Publications</sectionheading></td></tr>
-</table>
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
-  
-<tr>
-    <td width="33%" valign="top" align="center">
-        <img src="images/scla.png" alt="sym" width="400" height="250" style="border-radius:15px">
-    </td>
-
-    <td width="67%" valign="top">
-        <p>
-            <a href="#" id="scla"></a>
-            <heading>Learning Subject-Specific Adaptation for Emotion Understanding</heading>
-            <br>
-            <u><b>Shao-Yu Chang</b></u>, Jingyi Xu,
-            Hieu Le<sup>*</sup>, Dimitris Samaras<sup>*</sup>
-            <br>
-            <small><sup>*</sup> Equal advising</small>
-            <br>
-        </p>
-
-        <div class="poster" id="scla">
-        | <a href="javascript:toggleblock('scla_abs')">abstract</a> |
-        <a href="https://arxiv.org/abs/2612.06878">arXiv</a> |
-
-        <p align="justify">
-            <i id="scla_abs">
-                People express emotions differently.
+  <div class="wrapper">
+    <aside class="sidebar">
+      <img class="profile-photo" src="images/0511F56C-A18C-47A7-91B9-8B70433298A5_1_201_a.jpeg" alt="Shao-Yu (Becca) Chang">
+      <h1>Shao-Yu (Becca) Chang</h1>
+      <div class="sidebar-title">Ph.D. Student in Computer Science<br><strong>Stony Brook University</strong></div>
+      <div class="sidebar-links">
+        <a href="mailto:shaochang@cs.stonybrook.edu">Email</a>
+        <a href="https://drive.google.com/file/d/1_7MIlvApzMfWR9XRCV1EUeCkCEek6QIG/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;view_op=list_works&amp;gmla=AFix5MaaKvaX_R2cMbG8Boin7gKD0col0RaGOu-5DAlRVR2_SMXAFV5x5lLSEtxh-XzOuauH3ttQ0TSYYdOvHA&amp;user=1oHkIZUAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://github.com/shaoyuc3" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/shao-yu-becca-chang-2399431b0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </aside>
+    <main class="main-content">
+      <section id="about">
+        <h2>About Me</h2>
+        <p>I am a third-year Ph.D. student in Computer Science at <a href="https://www.cs.stonybrook.edu/">Stony Brook University</a> working with Prof. <a href="https://www3.cs.stonybrook.edu/~samaras/">Dimitris Samaras</a> at <a href="https://www3.cs.stonybrook.edu/~cvl/">CVLab</a>.</p>
+        <p>My research focuses on learning visual and multimodal representations for human emotion and behavior understanding, with an emphasis on modeling individual-specific affective patterns. I am fortunate to collaborate with Prof. <a href="https://neuro.stonybrookmedicine.edu/postgraduate-education-and-research/faculty/roman-kotov">Roman Kotov</a> and Dr. <a href="https://scholar.google.com/citations?user=47b3-2UAAAAJ&amp;hl=en">Min Eun (Michelle) Jeon</a> from the <a href="https://renaissance.stonybrookmedicine.edu/psychiatry">Department of Psychiatry and Behavioral Science</a> on multimodal mental disorder prediction from clinical interviews. I have also conducted research on generative models, including diffusion-based methods for image and video synthesis, editing, and virtual try-on.</p>
+        <p>Previously, I was a Research Assistant in <a href="https://homepage.iis.sinica.edu.tw/~liutyng/">CVML Lab</a> at <a href="https://www.iis.sinica.edu.tw/en/index.html">Academia Sinica</a>, working with Prof. <a href="https://homepage.iis.sinica.edu.tw/pages/liutyng/index_en.html">Tyng-Luh Liu</a>. I earned my Master's degree in Applied Mathematics with a specialization in Computational Science and Engineering at <a href="https://illinois.edu/">UIUC</a>, where I worked with Prof. <a href="http://luthuli.cs.uiuc.edu/~daf/">David Forsyth</a> and Prof. <a href="https://slazebni.cs.illinois.edu/">Svetlana Lazebnik</a>, and my B.S. in Applied Mathematics from <a href="https://www.math.nycu.edu.tw/faculty/e_index.php">National Chiao Tung University</a>, where I worked with Prof. <a href="https://jupiter.math.nycu.edu.tw/~ctw/">Chin-Tien Wu</a>.</p>
+      </section>
+      <!-- Keep Experience above Updates and retain the original institution icons -->
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="experience-list">
+          <div class="experience-item"><img class="experience-icon" src="images/sbu_logo.png" alt="SBU logo"><div class="experience-description"><h3>Stony Brook University</h3><p>Ph.D. in Computer Science</p></div><div class="experience-date">Aug 2024 – Present</div></div>
+          <div class="experience-item"><img class="experience-icon" src="images/iis_logo.png" alt="Academia Sinica logo"><div class="experience-description"><h3>Academia Sinica</h3><p>Research Assistant</p></div><div class="experience-date">Jul 2023 – May 2024</div></div>
+          <div class="experience-item"><img class="experience-icon" src="images/uiuc_logo.png" alt="UIUC logo"><div class="experience-description"><h3>University of Illinois Urbana-Champaign</h3><p>M.S. in Applied Mathematics</p></div><div class="experience-date">Aug 2021 – May 2023</div></div>
+          <div class="experience-item"><img class="experience-icon" src="images/nctu_icon.png" alt="NCTU logo"><div class="experience-description"><h3>National Chiao Tung University</h3><p>B.S. in Applied Mathematics · Research Assistant</p></div></div>
+        </div>
+      </section>
+      <section id="updates">
+        <h2>Updates</h2>
+        <ul class="news-list">
+          <li><span class="news-date">Aug 2025</span>Joined <a href="https://www3.cs.stonybrook.edu/~cvl/">CVLab</a> at SBU, advised by Prof. <a href="https://www3.cs.stonybrook.edu/~samaras/">Dimitris Samaras</a>!</li>
+          <li><span class="news-date">Aug 2024</span>Started my Ph.D. in Computer Science at SBU!</li>
+        </ul>
+      </section>
+      <section id="publications">
+        <h2>Publications</h2>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/scla.png" alt="Teaser for Learning Subject-Specific Adaptation for Emotion Understanding" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">Learning Subject-Specific Adaptation for Emotion Understanding</h3>
+            <div class="pub-authors"><strong><u>Shao-Yu Chang</u></strong>, Jingyi Xu, Hieu Le<sup>*</sup>, Dimitris Samaras<sup>*</sup></div>
+            <div class="pub-note"><sup>*</sup> Equal advising</div>
+            <span class="pub-venue">arXiv Preprint · 2026</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="scla_abs">[Abstract]</button>
+              <a href="https://arxiv.org/abs/2612.06878" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+            </span>
+            <div class="pub-abstract" id="scla_abs" hidden>People express emotions differently.
                 Psychological studies highlight systematic individual differences in facial expression and affective dynamics, yet most existing emotion recognition models apply shared prediction rules across individuals.
                 Inspired by these findings, we propose a personalization framework that learns subject-specific behavioral profiles conditioned on a small support set of unlabeled videos.
                 A lightweight hypernetwork generates low-rank parameters that define subject-specific transformations of the query facial-behavior representations, producing personalized corrections to a frozen population-level predictor.
                 We further tailor calibration to different prediction spaces: for continuous affect, we adjust the local affective level while preserving temporal variations; for categorical emotion, we recalibrate the relative evidence among emotion classes.
-                Experiments across multiple datasets and backbone models demonstrate improved emotion recognition and meaningful subject-specific adaption.
-            </i>
-        </p>
-        </div>
-    </td>
-</tr>
-
-  <tr>
-        <td width="33%" valign="top" align="center">
-            <img src="images/part_a_openface_au_face_heatmaps_dfew_video_crop.png" alt="sym" width="500" height="150" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="#" id="ling_aff"></a>
-                <heading>Evaluating Facial Representations for Capturing Linguistic Emotion</heading></a>
-                <br> 
-                <u><b>Shao-Yu Chang</b></u>, Panagiotis Kaliosis, Roman Kotov, Dimitris Samaras, H Andrew Schwartz
-                <br>
-            </p>
-    
-            <div class="poster" id="ling_aff">
-            | <a href="javascript:toggleblock('ling_aff_abs')">abstract</a> | <a href="https://shaoyuc3.github.io/">arXiv (coming soon)</a> |
-    
-            <p align="justify">
-                <i id='ling_aff_abs'>
-                  Models of facial expressions and movements could provide important behavioral signals for understanding emotional states and supporting mental health assessment, but their evaluations often lack ecological validity, being primarily compared to perceived emotions from third-party annotators.
-                  Recently, language-based assessments of emotion (herein, ``linguistic affect'') have demonstrated strong convergent and criterion validity for capturing emotion, offering a more ecologically sound avenue for training and evaluating facial expression models.
+                Experiments across multiple datasets and backbone models demonstrate improved emotion recognition and meaningful subject-specific adaption.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/part_a_openface_au_face_heatmaps_dfew_video_crop.png" alt="Teaser for Evaluating Facial Representations for Capturing Linguistic Emotion" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">Evaluating Facial Representations for Capturing Linguistic Emotion</h3>
+            <div class="pub-authors"><strong><u>Shao-Yu Chang</u></strong>, Panagiotis Kaliosis, Roman Kotov, Dimitris Samaras, H Andrew Schwartz</div>
+            <span class="pub-venue">Preprint</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="ling_aff_abs">[Abstract]</button>
+            </span>
+            <div class="pub-abstract" id="ling_aff_abs" hidden>Models of facial expressions and movements could provide important behavioral signals for understanding emotional states and supporting mental health assessment, but their evaluations often lack ecological validity, being primarily compared to perceived emotions from third-party annotators.
+                  Recently, language-based assessments of emotion (herein, “linguistic affect”) have demonstrated strong convergent and criterion validity for capturing emotion, offering a more ecologically sound avenue for training and evaluating facial expression models.
                   In this study, we evaluate the effectiveness of modern facial expression models and representations at capturing linguistic affect occurring at approximately the same time as facial expression observations.
                   Utilizing an unprecedented dataset of daily mental health interviews, we extract facial representations from multiple models: Action Unit (AU)-based features from FaceReader and OpenFace, non-AU facial behavior features from OpenFace, and facial embeddings from two state-of-the-art FLAME-based 3D face models, EMOCA and SMIRK.
                   We evaluate the ability of these representations to predict concurrent linguistic affect, represented as continuous scores for (i) emotional valence (from negative to positive) and (ii) emotional arousal (from calm to highly activated)dervied from transcripts using a pretrained lexical model. 
-                  We also consider linguistic semantic features captured from contextual embeddings of a transformer language model on transcribed language.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-    <tr>
-        <td width="33%" valign="top" align="center">
-            <img src="images/au.png" alt="sym" width="400" height="200" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="#" id="AU"></a>
-                <heading>Talking Head Generation via AU-Guided Landmark Prediction</heading></a>
-                <br> 
-                <u><b>Shao-Yu Chang</b></u>, Jingyi Xu, Hieu Le, Dimitris Samaras
-                <br>
-                ArXiv
-                <br>
-            </p>
-    
-            <div class="poster" id="AU">
-            | <a href="javascript:toggleblock('AU_abs')">abstract</a> | <a href="https://arxiv.org/abs/2509.19749">arXiv</a> |
-    
-            <p align="justify">
-                <i id='AU_abs'>
-                  We propose a two-stage framework for audio-driven talking head generation with fine-grained expression control via facial Action Units (AUs).
+                  We also consider linguistic semantic features captured from contextual embeddings of a transformer language model on transcribed language.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/au.png" alt="Teaser for Talking Head Generation via AU-Guided Landmark Prediction" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">Talking Head Generation via AU-Guided Landmark Prediction</h3>
+            <div class="pub-authors"><strong><u>Shao-Yu Chang</u></strong>, Jingyi Xu, Hieu Le, Dimitris Samaras</div>
+            <span class="pub-venue">arXiv Preprint</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="AU_abs">[Abstract]</button>
+              <a href="https://arxiv.org/abs/2509.19749" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+            </span>
+            <div class="pub-abstract" id="AU_abs" hidden>We propose a two-stage framework for audio-driven talking head generation with fine-grained expression control via facial Action Units (AUs).
                   Unlike prior methods relying on emotion labels or implicit AU conditioning, our model explicitly maps AUs to 2Dfacial landmarks, enabling physically grounded, per-frame expression control.
                   In the f irst stage, a variational motion generator predicts temporally coherent landmark sequences from audio and AU intensities.
                   In the second stage, a diffusion-based synthesizer generates realistic, lip-synced videos conditioned on these landmarks and a reference image.
-                  This separation of motion and appearance improves expression accuracy, temporal stability, and visual realism. Experiments on the MEAD dataset show that our method outperforms state-of-the-art baselines across multiple metrics, demonstrating the effectiveness of explicit AU-to-landmark modeling for expressive talking head generation.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-    <tr>
-        <td width="33%" valign="top" align="center">
-            <img src="images/acdg-vton4.png" alt="sym" width="300" height="180" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="#" id="ACDG-VTON"></a>
-                <heading>ACDG-VTON: Accurate and Contained Diffusion Generation for Virtual Try-On</heading></a>
-                <br> 
-                Jeffrey Zhang, Kedan Li, <u><b>Shao-Yu Chang</b></u>, David Forsyth
-                <br>
-                ArXiv
-                <br>
-            </p>
-    
-            <div class="poster" id="ACDG-VTON">
-            | <a href="javascript:toggleblock('ACDG-VTON_abs')">abstract</a> | <a href="https://arxiv.org/abs/2403.13951">arXiv</a> |
-    
-            <p align="justify">
-                <i id='ACDG-VTON_abs'>
-                  Virtual Try-on (VTON) involves generating images of a person wearing selected garments.
+                  This separation of motion and appearance improves expression accuracy, temporal stability, and visual realism. Experiments on the MEAD dataset show that our method outperforms state-of-the-art baselines across multiple metrics, demonstrating the effectiveness of explicit AU-to-landmark modeling for expressive talking head generation.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/acdg-vton4.png" alt="Teaser for ACDG-VTON: Accurate and Contained Diffusion Generation for Virtual Try-On" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">ACDG-VTON: Accurate and Contained Diffusion Generation for Virtual Try-On</h3>
+            <div class="pub-authors">Jeffrey Zhang, Kedan Li, <strong><u>Shao-Yu Chang</u></strong>, David Forsyth</div>
+            <span class="pub-venue">arXiv Preprint · 2024</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="ACDG-VTON_abs">[Abstract]</button>
+              <a href="https://arxiv.org/abs/2403.13951" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+            </span>
+            <div class="pub-abstract" id="ACDG-VTON_abs" hidden>Virtual Try-on (VTON) involves generating images of a person wearing selected garments.
                   Diffusion-based methods, in particular, can create high-quality images, but they struggle to maintain the identities of the input garments.
                   We identified this problem stems from the specifics in the training formulation for diffusion.
                   To address this, we propose a unique training scheme that limits the scope in which diffusion is trained.
@@ -281,76 +179,47 @@
                   In turn, this accurately preserves garment details during inference.
                   We demonstrate our method not only effectively conserves garment details but also allows for layering, styling, and shoe try-on.
                   Our method runs multi-garment try-on in a single inference cycle and can support high-quality zoomed-in generations without training in higher resolutions.
-                  Finally, we show our method surpasses prior methods in accuracy and quality.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-
-    <tr>
-        <td width="33%" valign="top" align="center">
-            <img src="images/diffusionAtlas.gif" alt="sym" width="300" height="180" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="#" id="DiffusionAtlas"></a>
-                <heading>DiffusionAtlas: High-fidelity Consistent Diffusion Video Editing</heading></a>
-                <br>
-                <u><b>Shao-Yu Chang</b></u>, Hwann-Tzong Chen, Tyng-Luh Liu
-                <br>
-                ArXiv
-                <br>
-            </p>
-    
-            <div class="poster" id="DiffusionAtlas">
-            | <a href="javascript:toggleblock('DiffusionAtlas_abs')">abstract</a> |
-            <a href="https://diffusionatlas.github.io/">project page</a> | <a href="https://arxiv.org/abs/2312.03772">arXiv</a> |
-    
-            <p align="justify">
-                <i id='DiffusionAtlas_abs'>
-                  We present a diffusion-based video editing framework, namely DiffusionAtlas, which can achieve both frame consistency and high fidelity in editing video object appearance.
-                  Despite the success in image editing, diffusion models still encounter significant hindrances when it comes to video editing due to the challenge of maintaining spatiotemporal consistency in the object's appearance across frames.
+                  Finally, we show our method surpasses prior methods in accuracy and quality.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/diffusionAtlas.gif" alt="Teaser for DiffusionAtlas: High-fidelity Consistent Diffusion Video Editing" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">DiffusionAtlas: High-fidelity Consistent Diffusion Video Editing</h3>
+            <div class="pub-authors"><strong><u>Shao-Yu Chang</u></strong>, Hwann-Tzong Chen, Tyng-Luh Liu</div>
+            <span class="pub-venue">arXiv Preprint · 2023</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="DiffusionAtlas_abs">[Abstract]</button>
+              <a href="https://diffusionatlas.github.io/" target="_blank" rel="noopener noreferrer">[Project Page]</a>
+              <a href="https://arxiv.org/abs/2312.03772" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+            </span>
+            <div class="pub-abstract" id="DiffusionAtlas_abs" hidden>We present a diffusion-based video editing framework, namely DiffusionAtlas, which can achieve both frame consistency and high fidelity in editing video object appearance.
+                  Despite the success in image editing, diffusion models still encounter significant hindrances when it comes to video editing due to the challenge of maintaining spatiotemporal consistency in the object&#x27;s appearance across frames.
                   On the other hand, atlas-based techniques allow propagating edits on the layered representations consistently back to frames.
                   However, they often struggle to create editing effects that adhere correctly to the user-provided textual or visual conditions due to the limitation of editing the texture atlas on a fixed UV mapping field.
                   Our method leverages a visual-textual diffusion model to edit objects directly on the diffusion atlases, ensuring coherent object identity across frames.
                   We design a loss term with atlas-based constraints and build a pretrained text-driven diffusion model as pixel-wise guidance for refining shape distortions and correcting texture deviations.
-                  Qualitative and quantitative experiments show that our method outperforms state-of-the-art methods in achieving consistent high-fidelity video-object editing.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-
-    <tr>
-        <td width="33%" valign="top" align="center">
-            <!-- <a href="#">
-            <img src="images/iscas20.png" alt="sym" width="100%" height="14%" style="border-radius:15px"></a> -->
-            <img src="images/initialization.png" alt="sym" width="300" height="200" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="#" id="initialization"></a>
-                <heading>Preserving Image Properties Through Initializations in Diffusion Models</heading></a>
-                <br>
-                Jeffrey Zhang, <u><b>Shao-Yu Chang</b></u>, Kedan Li, David Forsyth
-                <br>
-                WACV 2024
-                <br>
-            </p>
-    
-            <div class="poster" id="initialization">
-            | <a href="javascript:toggleblock('initialization_abs')">abstract</a> |
-            <a href="https://jeffz0.github.io/StableDiffusionInitialization/">project page</a> |
-            <a href="https://openaccess.thecvf.com/content/WACV2024/papers/Zhang_Preserving_Image_Properties_Through_Initializations_in_Diffusion_Models_WACV_2024_paper.pdf">paper</a> |
-    
-            <p align="justify">
-                <i id='initialization_abs'>
-                  Retail photography imposes specific requirements on images.
+                  Qualitative and quantitative experiments show that our method outperforms state-of-the-art methods in achieving consistent high-fidelity video-object editing.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/initialization.png" alt="Teaser for Preserving Image Properties Through Initializations in Diffusion Models" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">Preserving Image Properties Through Initializations in Diffusion Models</h3>
+            <div class="pub-authors">Jeffrey Zhang, <strong><u>Shao-Yu Chang</u></strong>, Kedan Li, David Forsyth</div>
+            <span class="pub-venue">WACV 2024</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="initialization_abs">[Abstract]</button>
+              <a href="https://jeffz0.github.io/StableDiffusionInitialization/" target="_blank" rel="noopener noreferrer">[Project Page]</a>
+              <a href="https://openaccess.thecvf.com/content/WACV2024/papers/Zhang_Preserving_Image_Properties_Through_Initializations_in_Diffusion_Models_WACV_2024_paper.pdf" target="_blank" rel="noopener noreferrer">[Paper]</a>
+            </span>
+            <div class="pub-abstract" id="initialization_abs" hidden>Retail photography imposes specific requirements on images.
                   For instance, images may need uniform background colors, consistent model poses, centered products, and consistent lighting.
-                  Minor deviations from these standards impact a site's aesthetic appeal, making the images unsuitable for use.
+                  Minor deviations from these standards impact a site&#x27;s aesthetic appeal, making the images unsuitable for use.
                   We show that Stable Diffusion methods, as currently applied, do not respect these requirements.
                   The usual practice of training the denoiser with a very noisy image and starting inference with a sample of pure noise leads to inconsistent generated images during inference.
                   This inconsistency occurs because it is easy to tell the difference between samples of the training and inference distributions.
@@ -358,76 +227,42 @@
                   The problem is easily fixed by initializing inference with samples from an approximation of noisy images.
                   However, in using such an approximation, the joint distribution of text and noisy image at inference time still slightly differs from that at training time.
                   This discrepancy is corrected by training the network with samples from the approximate noisy image distribution. Extensive experiments on real application data show significant qualitative and quantitative improvements in performance from adopting these procedures.
-                  Finally, our procedure can interact well with other control-based methods to further enhance the controllability of diffusion-based methods.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-  
-    <tr>
-        <td width="33%" valign="top" align="center">
-            <!-- <a href="#">
-            <img src="images/iscas20.png" alt="sym" width="100%" height="14%" style="border-radius:15px"></a> -->
-            <img src="images/controllable2.png" alt="sym" width="400" height="180" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="#" id="controllable"></a>
-                <heading>Controlling Virtual Try-on Pipeline Through Rendering Policies</heading></a>
-                <br>
-                Kedan Li, Jeffrey Zhang, <u><b>Shao-Yu Chang</b></u>, David Forsyth
-                <br>
-                WACV 2024
-                <br>
-            </p>
-    
-            <div class="poster" id="controllable">
-            | <a href="javascript:toggleblock('controllable_abs')">abstract</a> |
-            <a href="https://openaccess.thecvf.com/content/WACV2024/papers/Li_Controlling_Virtual_Try-On_Pipeline_Through_Rendering_Policies_WACV_2024_paper.pdf">paper</a> |
-    
-            <p align="justify">
-                <i id='controllable_abs'>
-                  This paper shows how to impose rendering policies on a virtual try-on (VTON) pipeline. Our rendering policies are lightweight procedural descriptions of how the pipeline should render outfits or render particular types of garments.
+                  Finally, our procedure can interact well with other control-based methods to further enhance the controllability of diffusion-based methods.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/controllable2.png" alt="Teaser for Controlling Virtual Try-on Pipeline Through Rendering Policies" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">Controlling Virtual Try-on Pipeline Through Rendering Policies</h3>
+            <div class="pub-authors">Kedan Li, Jeffrey Zhang, <strong><u>Shao-Yu Chang</u></strong>, David Forsyth</div>
+            <span class="pub-venue">WACV 2024</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="controllable_abs">[Abstract]</button>
+              <a href="https://openaccess.thecvf.com/content/WACV2024/papers/Li_Controlling_Virtual_Try-On_Pipeline_Through_Rendering_Policies_WACV_2024_paper.pdf" target="_blank" rel="noopener noreferrer">[Paper]</a>
+            </span>
+            <div class="pub-abstract" id="controllable_abs" hidden>This paper shows how to impose rendering policies on a virtual try-on (VTON) pipeline. Our rendering policies are lightweight procedural descriptions of how the pipeline should render outfits or render particular types of garments.
                   Our policies are procedural expressions describing offsets to the control points for each set of garment types.
                   The policies are easily authored and are generalizable to any outfit composed of garments of similar types.
-                  We describe a VTON pipeline that accepts our policies to modify garment drapes and produce high-quality try-on images with garment attributes preserved.
-                  <br>
-                  Layered outfits are a particular challenge to VTON systems because learning to coordinate warps between multiple garments so that nothing sticks out is difficult.
+                  We describe a VTON pipeline that accepts our policies to modify garment drapes and produce high-quality try-on images with garment attributes preserved. Layered outfits are a particular challenge to VTON systems because learning to coordinate warps between multiple garments so that nothing sticks out is difficult.
                   Our rendering policies offer a lightweight and effective procedure to achieve this coordination, while also allowing precise manipulation of drape.
-                  Drape describes the way in which a garment is worn (for example, a shirt could be tucked or untucked).
-                  <br>
-                  Quantitative and qualitative evaluations demonstrate that our method allows effective manipulation of drape and produces significant measurable improvements in rendering quality for complicated layering interactions.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-
-    <tr>
-        <td width="33%" valign="top" align="center">
-            <img src="images/handwriting.png" alt="sym" width="300" height="150" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="#" id="handwriting"></a>
-                <heading>Comparing Handwriting Fluency in English Language Teaching Using Computer Vision Techniques</heading></a>
-                <br>
-                Chuan-Wei Syu, <u><b>Shao-Yu Chang</b></u>, Chi-Cheng Chang.
-                <br>
-                ICITL 2023
-                <br>
-            </p>
-    
-            <div class="poster" id="handwriting">
-            | <a href="javascript:toggleblock('handwriting_abs')">abstract</a> |
-            <a href="https://link.springer.com/chapter/10.1007/978-3-031-40113-8_5">paper</a> |
-    
-            <p align="justify">
-                <i id='handwriting_abs'>
-                  Educational materials play a vital role in effectively conveying information to learners, with the readability and legibility of written text serving as crucial factors.
+                  Drape describes the way in which a garment is worn (for example, a shirt could be tucked or untucked). Quantitative and qualitative evaluations demonstrate that our method allows effective manipulation of drape and produces significant measurable improvements in rendering quality for complicated layering interactions.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/handwriting.png" alt="Teaser for Comparing Handwriting Fluency in English Language Teaching Using Computer Vision Techniques" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">Comparing Handwriting Fluency in English Language Teaching Using Computer Vision Techniques</h3>
+            <div class="pub-authors">Chuan-Wei Syu, <strong><u>Shao-Yu Chang</u></strong>, Chi-Cheng Chang</div>
+            <span class="pub-venue">ICITL 2023</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="handwriting_abs">[Abstract]</button>
+              <a href="https://link.springer.com/chapter/10.1007/978-3-031-40113-8_5" target="_blank" rel="noopener noreferrer">[Paper]</a>
+            </span>
+            <div class="pub-abstract" id="handwriting_abs" hidden>Educational materials play a vital role in effectively conveying information to learners, with the readability and legibility of written text serving as crucial factors.
                   This study investigates the influence of font selection on educational materials and explores the relationship between handwriting fluency and cognitive load.
                   By identifying challenges in written expression, such as reduced working memory capacity, text organization difficulties, and content recall issues, the study sheds light on the significance of neat handwriting.
                   The research emphasizes the relevance of neat handwriting in critical examinations, including college entrance exams, academic English exams, and job interviews, where the fluency of one’s handwriting can impact the decision-making process of interviewers.
@@ -437,134 +272,64 @@
                   In this study, machine vision techniques are applied to score fonts used in educational materials.
                   The OpenCV computer vision library is utilized to extract visual features of fonts from images, enabling the analysis of their legibility and readability.
                   The primary objective is to provide educators with an automated and objective tool for scoring handwriting, reducing visual fatigue, and ensuring impartial evaluations.
-                  This research contributes to enhancing the quality of educational materials and provides valuable insights for educators, researchers, and font designers.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-
-    <tr>
-        <td width="33%" valign="top" align="center">
-            <img src="images/siamcse21.png" alt="sym" width="300" height="200" style="border-radius:15px">
-        </td>
-
-        <td width="67%" valign="top">
-            <p>
-                <a href="https://meetings.siam.org/sess/dsp_talk.cfm?p=109897">
-                <heading>Classification of Satellite Images with Spectral Indices</heading></a>
-                <br>
-                <u><b>Shao-Yu Chang</b></u>, Chin-Tien Wu
-                <br>
-                SIAM CSE 2021 (Poster Presentation)
-                <br>
-            </p>
-    
-            <div class="poster" id="siamcse21">
-            | <a href="javascript:toggleblock('siamcse21_abs')">abstract</a> |
-            <a href="https://drive.google.com/file/d/1XZfx187wEOQI5lvzev-sYabdoE2HR2u5/view">poster</a> |
-    
-            <p align="justify">
-                <i id='siamcse21_abs'>
-                  Spectral indices are combinations of the pixel values from two or more spectral bands in a multispectral image.
+                  This research contributes to enhancing the quality of educational materials and provides valuable insights for educators, researchers, and font designers.</div>
+          </div>
+        </article>
+        <article class="pub-row">
+          <div class="pub-figure-container">
+            <img class="pub-figure" src="images/siamcse21.png" alt="Teaser for Classification of Satellite Images with Spectral Indices" loading="lazy">
+          </div>
+          <div class="pub-details">
+            <h3 class="pub-title">Classification of Satellite Images with Spectral Indices</h3>
+            <div class="pub-authors"><strong><u>Shao-Yu Chang</u></strong>, Chin-Tien Wu</div>
+            <span class="pub-venue">SIAM CSE 2021 · Poster</span>
+            <span class="pub-links">
+              <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="siamcse21_abs">[Abstract]</button>
+              <a href="https://drive.google.com/file/d/1XZfx187wEOQI5lvzev-sYabdoE2HR2u5/view" target="_blank" rel="noopener noreferrer">[Poster]</a>
+            </span>
+            <div class="pub-abstract" id="siamcse21_abs" hidden>Spectral indices are combinations of the pixel values from two or more spectral bands in a multispectral image.
                   Spectral indices are used to highlight pixels showing the relative abundance or lack of a land-cover type of interest in an image.
                   This study aims to build a feature space with some spectral indices and see if those indices are useful and efficient for the classification of satellite images.
                   The training data is extracted from the NAIP program with six classes (building, barren land, trees, grassland, road, and water).
                   Each image has four spectral bands (RED, GREEN, BLUE, and NIR). After some comparison and analysis, the spectral indices used are Modified Soil-adjusted Vegetation Index (MSAVI), Atmospherically Resistant Vegetation Index (ARVI), Normalized Difference Water Index (NDWI), Difference Spectral Building Index (DSBI), and Road Extraction Index (REI).
                   With these spectral indices and the distribution of the four spectral bands (here, we use mean and standard deviation to represent each distribution), an 18-dimensional feature space is formed.
                   The dimensionality of the feature space is then reduced to improve the classification accuracy using the Unsupervised Feature Selection with Ordinal Locality (UFSOL).
-                  The spectral indices have performed a good job as features and has attained 92.58% of accuracy.
-                </i>
-            </p>
-            </div>
-        </td>
-    </tr>
-
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
-        <tr><td><sectionheading>&nbsp;&nbsp;Projects</sectionheading></td></tr>
-</table>
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
-    <tr>
-        <td width="50%" valign="top" align="center">
-            <img src="images/dior_vton.jpg" alt="sym" width="350" height="220" style="border-radius:15px">
-        </td>
-
-        <td width="50%" valign="top">
-            <p>
-                <a href="#" id="dior-vton"></a>
-                <heading>Learning Virtual Try-on for Image-based Tasks</heading>
-                <br>
-                 An implementation of image-based virtual try-on using <a href="https://arxiv.org/abs/2104.07021">DiOr</a> as the base pipeline and <a href="https://arxiv.org/abs/2204.01046">Parser-Based Appearance Flow Style</a> as the flow field estimator.
-                <br>
-                 | <a href="https://github.com/shaoyuc3/dior-VTON">code</a> |
-            </p>
-        </td>
-    </tr>
-
-  
-<!-- =================== Awards =================== -->
-<table width="100%" align="center" border="0" cellpadding="10">
-  <tr>
-    <td>
-      <sectionheading>&nbsp;&nbsp;Awards</sectionheading>
-        <ul>
+                  The spectral indices have performed a good job as features and has attained 92.58% of accuracy.</div>
+          </div>
+        </article>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <article class="pub-row">
+          <div class="pub-figure-container"><img class="pub-figure" src="images/dior_vton.jpg" alt="Virtual try-on project teaser" loading="lazy"></div>
+          <div class="pub-details">
+            <h3 class="pub-title">Learning Virtual Try-on for Image-based Tasks</h3>
+            <p class="project-summary">An implementation of image-based virtual try-on using <a href="https://arxiv.org/abs/2104.07021">DiOr</a> as the base pipeline and <a href="https://arxiv.org/abs/2204.01046">Parser-Based Appearance Flow Style</a> as the flow field estimator.</p>
+            <span class="pub-links"><a href="https://github.com/shaoyuc3/dior-VTON" target="_blank" rel="noopener noreferrer">[Code]</a></span>
+          </div>
+        </article>
+      </section>
+      <section id="awards">
+        <h2>Awards</h2>
+        <ul class="awards-list">
           <li>Excellence Fellowship, SBU</li>
           <li>Mathematics Presidential Award for Outstanding Performance in Discrete Mathematics, NCTU</li>
         </ul>
-    </td>
-  </tr>
-</table>
-
-<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-    <tr><td><br><p align="right"><font size="2">
-    Thanks for this <a href="https://yccyenchicheng.github.io/">template</a>.
-    </font></p></td></tr>
-    
-</table>
-  </td> </tr>
-</table>
-
-<script xml:space="preserve" language="JavaScript">
-hideallbibs();
-</script>
-  
-<script xml:space="preserve" language="JavaScript">
-hideblock('controllable_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('initialization_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('DiffusionAtlas_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('ACDG-VTON_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('AU_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('ling_aff_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('scla_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('handwriting_abs');
-</script>
-
-<script xml:space="preserve" language="JavaScript">
-hideblock('siamcse21_abs');
-</script>
-
-</script>
+      </section>
+      <footer>&copy; 2026 Shao-Yu (Becca) Chang.</footer>
+    </main>
+  </div>
+  <script>
+    // Abstracts are hidden by default and opened independently on click.
+    document.querySelectorAll('.abstract-toggle').forEach((button) => {
+      button.addEventListener('click', () => {
+        const abstract = document.getElementById(button.getAttribute('aria-controls'));
+        const opening = abstract.hidden;
+        abstract.hidden = !opening;
+        button.setAttribute('aria-expanded', String(opening));
+        button.textContent = opening ? '[Hide Abstract]' : '[Abstract]';
+      });
+    });
+  </script>
 </body>
-
 </html>
